@@ -16,10 +16,10 @@ Weekly worktime breakdown
 <!--START_SECTION:waka-->
 
 ```txt
-Other      3 hrs 22 mins         ████████▓░░░░░░░░░░░░░░░░   34.96 %
-TeX        2 hrs 45 mins         ███████▒░░░░░░░░░░░░░░░░░   28.67 %
-Markdown   2 hrs 39 mins         ███████░░░░░░░░░░░░░░░░░░   27.66 %
-BibTeX     50 mins               ██▒░░░░░░░░░░░░░░░░░░░░░░   08.71 %
+Other      3 hrs 5 mins          ████████▓░░░░░░░░░░░░░░░░   34.04 %
+TeX        2 hrs 45 mins         ███████▓░░░░░░░░░░░░░░░░░   30.40 %
+Markdown   2 hrs 23 mins         ██████▓░░░░░░░░░░░░░░░░░░   26.33 %
+BibTeX     50 mins               ██▒░░░░░░░░░░░░░░░░░░░░░░   09.24 %
 ```
 
 <!--END_SECTION:waka-->
